@@ -1,0 +1,193 @@
+{
+  "scope": "congressional",
+  "contest_type": "governor",
+  "year": 2026,
+  "status": "official",
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "aggregation": "precinct crosswalk; inferred assignments where precinct codes changed",
+  "unmatched_precincts": 0,
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 202314,
+        "rep_votes": 130159,
+        "other_votes": 8369,
+        "total_votes": 340842,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -72155,
+        "margin_pct": -21.169632850411627,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "2": {
+        "dem_votes": 97512,
+        "rep_votes": 173067,
+        "other_votes": 10957,
+        "total_votes": 281536,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": 75555,
+        "margin_pct": 26.836710047738123,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "3": {
+        "dem_votes": 243963,
+        "rep_votes": 67731,
+        "other_votes": 6026,
+        "total_votes": 317720,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -176232,
+        "margin_pct": -55.46770741533425,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "4": {
+        "dem_votes": 126179,
+        "rep_votes": 186250,
+        "other_votes": 12936,
+        "total_votes": 325365,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": 60071,
+        "margin_pct": 18.462649639635487,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 134781,
+        "rep_votes": 164316,
+        "other_votes": 13141,
+        "total_votes": 312238,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": 29535,
+        "margin_pct": 9.459130535040577,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "6": {
+        "dem_votes": 120357,
+        "rep_votes": 154797,
+        "other_votes": 12627,
+        "total_votes": 287781,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": 34440,
+        "margin_pct": 11.967433569276638,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "7": {
+        "dem_votes": 181469,
+        "rep_votes": 151261,
+        "other_votes": 9594,
+        "total_votes": 342324,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -30208,
+        "margin_pct": -8.824388590925555,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "8": {
+        "dem_votes": 144856,
+        "rep_votes": 162817,
+        "other_votes": 9771,
+        "total_votes": 317444,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": 17961,
+        "margin_pct": 5.658005821499225,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "9": {
+        "dem_votes": 165719,
+        "rep_votes": 128637,
+        "other_votes": 12025,
+        "total_votes": 306381,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -37082,
+        "margin_pct": -12.103230944477627,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "10": {
+        "dem_votes": 168403,
+        "rep_votes": 131200,
+        "other_votes": 9911,
+        "total_votes": 309514,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -37203,
+        "margin_pct": -12.019811704801722,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "11": {
+        "dem_votes": 225564,
+        "rep_votes": 42247,
+        "other_votes": 5530,
+        "total_votes": 273341,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -183317,
+        "margin_pct": -67.06531402167988,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "12": {
+        "dem_votes": 130800,
+        "rep_votes": 166581,
+        "other_votes": 11605,
+        "total_votes": 308986,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": 35781,
+        "margin_pct": 11.58013631685578,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "13": {
+        "dem_votes": 191300,
+        "rep_votes": 127510,
+        "other_votes": 10320,
+        "total_votes": 329130,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -63790,
+        "margin_pct": -19.38139944702701,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "14": {
+        "dem_votes": 161996,
+        "rep_votes": 152041,
+        "other_votes": 12411,
+        "total_votes": 326448,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -9955,
+        "margin_pct": -3.0494902710385725,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "15": {
+        "dem_votes": 165261,
+        "rep_votes": 126434,
+        "other_votes": 9339,
+        "total_votes": 301034,
+        "dem_candidate": "Amy Acton",
+        "rep_candidate": "Vivek Ramaswamy",
+        "margin": -38827,
+        "margin_pct": -12.897878644937116,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

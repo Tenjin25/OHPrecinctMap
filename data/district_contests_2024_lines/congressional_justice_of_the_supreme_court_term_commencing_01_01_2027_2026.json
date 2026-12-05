@@ -1,0 +1,193 @@
+{
+  "scope": "congressional",
+  "contest_type": "justice_of_the_supreme_court_term_commencing_01_01_2027",
+  "year": 2026,
+  "status": "official",
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "aggregation": "precinct crosswalk; inferred assignments where precinct codes changed",
+  "unmatched_precincts": 0,
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 195748,
+        "rep_votes": 140494,
+        "other_votes": 0,
+        "total_votes": 336242,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -55254,
+        "margin_pct": -16.43280732329691,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "2": {
+        "dem_votes": 92231,
+        "rep_votes": 186433,
+        "other_votes": 0,
+        "total_votes": 278664,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": 94202,
+        "margin_pct": 33.80486894611432,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "3": {
+        "dem_votes": 233974,
+        "rep_votes": 76282,
+        "other_votes": 0,
+        "total_votes": 310256,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -157692,
+        "margin_pct": -50.826414315919756,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "4": {
+        "dem_votes": 119096,
+        "rep_votes": 202429,
+        "other_votes": 0,
+        "total_votes": 321525,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": 83333,
+        "margin_pct": 25.918046808179767,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 128011,
+        "rep_votes": 179136,
+        "other_votes": 0,
+        "total_votes": 307147,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": 51125,
+        "margin_pct": 16.64512432157892,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "6": {
+        "dem_votes": 116499,
+        "rep_votes": 168413,
+        "other_votes": 0,
+        "total_votes": 284912,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": 51914,
+        "margin_pct": 18.221064749817486,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "7": {
+        "dem_votes": 171777,
+        "rep_votes": 161217,
+        "other_votes": 0,
+        "total_votes": 332994,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -10560,
+        "margin_pct": -3.171228310420007,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "8": {
+        "dem_votes": 139439,
+        "rep_votes": 174341,
+        "other_votes": 0,
+        "total_votes": 313780,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": 34902,
+        "margin_pct": 11.123079864873478,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "9": {
+        "dem_votes": 160121,
+        "rep_votes": 141902,
+        "other_votes": 0,
+        "total_votes": 302023,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -18219,
+        "margin_pct": -6.03232204169881,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "10": {
+        "dem_votes": 164047,
+        "rep_votes": 142457,
+        "other_votes": 0,
+        "total_votes": 306504,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -21590,
+        "margin_pct": -7.0439537493801065,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "11": {
+        "dem_votes": 221603,
+        "rep_votes": 45624,
+        "other_votes": 0,
+        "total_votes": 267227,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -175979,
+        "margin_pct": -65.85374980821548,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "12": {
+        "dem_votes": 123139,
+        "rep_votes": 182117,
+        "other_votes": 0,
+        "total_votes": 305256,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": 58978,
+        "margin_pct": 19.32083235055167,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "13": {
+        "dem_votes": 184519,
+        "rep_votes": 138573,
+        "other_votes": 0,
+        "total_votes": 323092,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -45946,
+        "margin_pct": -14.22071731890607,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "14": {
+        "dem_votes": 154922,
+        "rep_votes": 166338,
+        "other_votes": 0,
+        "total_votes": 321260,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": 11416,
+        "margin_pct": 3.5535080620058523,
+        "winner": "REP",
+        "color": "#fcbba1"
+      },
+      "15": {
+        "dem_votes": 156942,
+        "rep_votes": 138495,
+        "other_votes": 0,
+        "total_votes": 295437,
+        "dem_candidate": "Marilyn Zayas",
+        "rep_candidate": "Daniel R. Hawkins",
+        "margin": -18447,
+        "margin_pct": -6.243970795804182,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "scope": "congressional",
+  "contest_type": "justice_of_the_supreme_court_term_commencing_01_02_2027",
+  "year": 2026,
+  "status": "official",
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "aggregation": "precinct crosswalk; inferred assignments where precinct codes changed",
+  "unmatched_precincts": 0,
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 196090,
+        "rep_votes": 139792,
+        "other_votes": 0,
+        "total_votes": 335882,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -56298,
+        "margin_pct": -16.761243531954676,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "2": {
+        "dem_votes": 93861,
+        "rep_votes": 184407,
+        "other_votes": 0,
+        "total_votes": 278268,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": 90546,
+        "margin_pct": 32.539134934667295,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "3": {
+        "dem_votes": 236277,
+        "rep_votes": 74460,
+        "other_votes": 0,
+        "total_votes": 310737,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -161817,
+        "margin_pct": -52.07522760405101,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "4": {
+        "dem_votes": 120974,
+        "rep_votes": 200248,
+        "other_votes": 0,
+        "total_votes": 321222,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": 79274,
+        "margin_pct": 24.67888251738673,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 129187,
+        "rep_votes": 178603,
+        "other_votes": 0,
+        "total_votes": 307790,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": 49416,
+        "margin_pct": 16.055102504954675,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "6": {
+        "dem_votes": 118270,
+        "rep_votes": 166294,
+        "other_votes": 0,
+        "total_votes": 284564,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": 48024,
+        "margin_pct": 16.87634416159458,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "7": {
+        "dem_votes": 171427,
+        "rep_votes": 162157,
+        "other_votes": 0,
+        "total_votes": 333584,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -9270,
+        "margin_pct": -2.778910259484867,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "8": {
+        "dem_votes": 140365,
+        "rep_votes": 173345,
+        "other_votes": 0,
+        "total_votes": 313710,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": 32980,
+        "margin_pct": 10.512894074144912,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "9": {
+        "dem_votes": 160856,
+        "rep_votes": 141257,
+        "other_votes": 0,
+        "total_votes": 302113,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -19599,
+        "margin_pct": -6.487307729227143,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "10": {
+        "dem_votes": 165316,
+        "rep_votes": 141423,
+        "other_votes": 0,
+        "total_votes": 306739,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -23893,
+        "margin_pct": -7.7893583795995935,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "11": {
+        "dem_votes": 221197,
+        "rep_votes": 46073,
+        "other_votes": 0,
+        "total_votes": 267270,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -175124,
+        "margin_pct": -65.52325363864257,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "12": {
+        "dem_votes": 125735,
+        "rep_votes": 179376,
+        "other_votes": 0,
+        "total_votes": 305111,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": 53641,
+        "margin_pct": 17.58081485098866,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "13": {
+        "dem_votes": 185334,
+        "rep_votes": 137828,
+        "other_votes": 0,
+        "total_votes": 323162,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -47506,
+        "margin_pct": -14.700366998595133,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "14": {
+        "dem_votes": 155155,
+        "rep_votes": 166390,
+        "other_votes": 0,
+        "total_votes": 321545,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": 11235,
+        "margin_pct": 3.4940677043648636,
+        "winner": "REP",
+        "color": "#fcbba1"
+      },
+      "15": {
+        "dem_votes": 159008,
+        "rep_votes": 136636,
+        "other_votes": 0,
+        "total_votes": 295644,
+        "dem_candidate": "Jennifer Brunner",
+        "rep_candidate": "Colleen O'Donnell",
+        "margin": -22372,
+        "margin_pct": -7.567209211078188,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

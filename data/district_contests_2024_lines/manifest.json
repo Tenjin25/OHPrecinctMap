@@ -49,6 +49,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "attorney_general",
+      "year": 2026,
+      "file": "congressional_attorney_general_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
+      "lines_year": 2024
+    },
+    {
       "scope": "congressional",
       "contest_type": "auditor",
       "year": 2006,
@@ -86,6 +95,15 @@
       "year": 2022,
       "file": "congressional_auditor_2022.json",
       "rows": 15,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "auditor",
+      "year": 2026,
+      "file": "congressional_auditor_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
       "lines_year": 2024
     },
     {
@@ -153,6 +171,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "governor",
+      "year": 2026,
+      "file": "congressional_governor_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
+      "lines_year": 2024
+    },
+    {
       "scope": "congressional",
       "contest_type": "justice_of_the_supreme_court_term_commencing_01_01_2013",
       "year": 2012,
@@ -174,6 +201,15 @@
       "year": 2024,
       "file": "congressional_justice_of_the_supreme_court_term_commencing_01_01_2025_2024.json",
       "rows": 15,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "justice_of_the_supreme_court_term_commencing_01_01_2027",
+      "year": 2026,
+      "file": "congressional_justice_of_the_supreme_court_term_commencing_01_01_2027_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
       "lines_year": 2024
     },
     {
@@ -206,6 +242,15 @@
       "year": 2024,
       "file": "congressional_justice_of_the_supreme_court_term_commencing_01_02_2025_2024.json",
       "rows": 15,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "justice_of_the_supreme_court_term_commencing_01_02_2027",
+      "year": 2026,
+      "file": "congressional_justice_of_the_supreme_court_term_commencing_01_02_2027_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
       "lines_year": 2024
     },
     {
@@ -321,6 +366,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "secretary_of_state",
+      "year": 2026,
+      "file": "congressional_secretary_of_state_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
+      "lines_year": 2024
+    },
+    {
       "scope": "congressional",
       "contest_type": "treasurer",
       "year": 2006,
@@ -358,6 +412,15 @@
       "year": 2022,
       "file": "congressional_treasurer_2022.json",
       "rows": 15,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "treasurer",
+      "year": 2026,
+      "file": "congressional_treasurer_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
       "lines_year": 2024
     },
     {
@@ -441,6 +504,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "us_senate",
+      "year": 2026,
+      "file": "congressional_us_senate_2026.json",
+      "rows": 15,
+      "status": "official",
+      "scope": "congressional",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_house",
       "contest_type": "attorney_general",
       "year": 2006,
@@ -489,6 +561,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "attorney_general",
+      "year": 2026,
+      "file": "state_house_attorney_general_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_house",
       "contest_type": "auditor",
       "year": 2006,
@@ -526,6 +607,15 @@
       "year": 2022,
       "file": "state_house_auditor_2022.json",
       "rows": 99,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "auditor",
+      "year": 2026,
+      "file": "state_house_auditor_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
       "lines_year": 2024
     },
     {
@@ -593,6 +683,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "governor",
+      "year": 2026,
+      "file": "state_house_governor_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_house",
       "contest_type": "justice_of_the_supreme_court_term_commencing_01_01_2013",
       "year": 2012,
@@ -614,6 +713,15 @@
       "year": 2024,
       "file": "state_house_justice_of_the_supreme_court_term_commencing_01_01_2025_2024.json",
       "rows": 99,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "justice_of_the_supreme_court_term_commencing_01_01_2027",
+      "year": 2026,
+      "file": "state_house_justice_of_the_supreme_court_term_commencing_01_01_2027_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
       "lines_year": 2024
     },
     {
@@ -646,6 +754,15 @@
       "year": 2024,
       "file": "state_house_justice_of_the_supreme_court_term_commencing_01_02_2025_2024.json",
       "rows": 99,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "justice_of_the_supreme_court_term_commencing_01_02_2027",
+      "year": 2026,
+      "file": "state_house_justice_of_the_supreme_court_term_commencing_01_02_2027_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
       "lines_year": 2024
     },
     {
@@ -761,6 +878,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "secretary_of_state",
+      "year": 2026,
+      "file": "state_house_secretary_of_state_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_house",
       "contest_type": "state_house",
       "year": 2022,
@@ -777,13 +903,13 @@
       "lines_year": 2024
     },
     {
-      "scope": "state_house",
       "contest_type": "state_house",
       "year": 2026,
       "file": "state_house_state_house_2026.json",
       "rows": 99,
-      "lines_year": 2024,
-      "status": "unofficial"
+      "status": "official",
+      "scope": "state_house",
+      "lines_year": 2024
     },
     {
       "scope": "state_house",
@@ -823,6 +949,15 @@
       "year": 2022,
       "file": "state_house_treasurer_2022.json",
       "rows": 99,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "treasurer",
+      "year": 2026,
+      "file": "state_house_treasurer_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
       "lines_year": 2024
     },
     {
@@ -890,6 +1025,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "us_senate",
+      "year": 2026,
+      "file": "state_house_us_senate_2026.json",
+      "rows": 99,
+      "status": "official",
+      "scope": "state_house",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_senate",
       "contest_type": "attorney_general",
       "year": 2006,
@@ -938,6 +1082,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "attorney_general",
+      "year": 2026,
+      "file": "state_senate_attorney_general_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_senate",
       "contest_type": "auditor",
       "year": 2006,
@@ -975,6 +1128,15 @@
       "year": 2022,
       "file": "state_senate_auditor_2022.json",
       "rows": 33,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "auditor",
+      "year": 2026,
+      "file": "state_senate_auditor_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
       "lines_year": 2024
     },
     {
@@ -1042,6 +1204,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "governor",
+      "year": 2026,
+      "file": "state_senate_governor_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_senate",
       "contest_type": "justice_of_the_supreme_court_term_commencing_01_01_2013",
       "year": 2012,
@@ -1063,6 +1234,15 @@
       "year": 2024,
       "file": "state_senate_justice_of_the_supreme_court_term_commencing_01_01_2025_2024.json",
       "rows": 33,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "justice_of_the_supreme_court_term_commencing_01_01_2027",
+      "year": 2026,
+      "file": "state_senate_justice_of_the_supreme_court_term_commencing_01_01_2027_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
       "lines_year": 2024
     },
     {
@@ -1095,6 +1275,15 @@
       "year": 2024,
       "file": "state_senate_justice_of_the_supreme_court_term_commencing_01_02_2025_2024.json",
       "rows": 33,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "justice_of_the_supreme_court_term_commencing_01_02_2027",
+      "year": 2026,
+      "file": "state_senate_justice_of_the_supreme_court_term_commencing_01_02_2027_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
       "lines_year": 2024
     },
     {
@@ -1210,6 +1399,15 @@
       "lines_year": 2024
     },
     {
+      "contest_type": "secretary_of_state",
+      "year": 2026,
+      "file": "state_senate_secretary_of_state_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
+      "lines_year": 2024
+    },
+    {
       "scope": "state_senate",
       "contest_type": "state_senate",
       "year": 2022,
@@ -1226,13 +1424,13 @@
       "lines_year": 2024
     },
     {
-      "scope": "state_senate",
       "contest_type": "state_senate",
       "year": 2026,
       "file": "state_senate_state_senate_2026.json",
       "rows": 17,
-      "lines_year": 2024,
-      "status": "unofficial"
+      "status": "official",
+      "scope": "state_senate",
+      "lines_year": 2024
     },
     {
       "scope": "state_senate",
@@ -1272,6 +1470,15 @@
       "year": 2022,
       "file": "state_senate_treasurer_2022.json",
       "rows": 33,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "treasurer",
+      "year": 2026,
+      "file": "state_senate_treasurer_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
       "lines_year": 2024
     },
     {
@@ -1336,6 +1543,15 @@
       "year": 2024,
       "file": "state_senate_us_senate_2024.json",
       "rows": 33,
+      "lines_year": 2024
+    },
+    {
+      "contest_type": "us_senate",
+      "year": 2026,
+      "file": "state_senate_us_senate_2026.json",
+      "rows": 33,
+      "status": "official",
+      "scope": "state_senate",
       "lines_year": 2024
     }
   ]

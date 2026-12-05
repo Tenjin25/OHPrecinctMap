@@ -1,0 +1,193 @@
+{
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "year": 2026,
+  "status": "official",
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "aggregation": "precinct crosswalk; inferred assignments where precinct codes changed",
+  "unmatched_precincts": 0,
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 194624,
+        "rep_votes": 143207,
+        "other_votes": 0,
+        "total_votes": 337831,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -51417,
+        "margin_pct": -15.219740047538563,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "2": {
+        "dem_votes": 90970,
+        "rep_votes": 188127,
+        "other_votes": 0,
+        "total_votes": 279097,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": 97157,
+        "margin_pct": 34.81119467425304,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "3": {
+        "dem_votes": 233984,
+        "rep_votes": 77719,
+        "other_votes": 0,
+        "total_votes": 311703,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -156265,
+        "margin_pct": -50.132658331809445,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "4": {
+        "dem_votes": 116709,
+        "rep_votes": 206084,
+        "other_votes": 0,
+        "total_votes": 322793,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": 89375,
+        "margin_pct": 27.6880229744759,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 125639,
+        "rep_votes": 183033,
+        "other_votes": 0,
+        "total_votes": 308672,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": 57394,
+        "margin_pct": 18.593847190545304,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "6": {
+        "dem_votes": 113691,
+        "rep_votes": 170031,
+        "other_votes": 0,
+        "total_votes": 283722,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": 56340,
+        "margin_pct": 19.85746611119335,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "7": {
+        "dem_votes": 170427,
+        "rep_votes": 166424,
+        "other_votes": 0,
+        "total_votes": 336851,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -4003,
+        "margin_pct": -1.1883592448886897,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "8": {
+        "dem_votes": 137440,
+        "rep_votes": 176765,
+        "other_votes": 0,
+        "total_votes": 314205,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": 39325,
+        "margin_pct": 12.515714262981176,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "9": {
+        "dem_votes": 159085,
+        "rep_votes": 144385,
+        "other_votes": 0,
+        "total_votes": 303470,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -14700,
+        "margin_pct": -4.843971397502225,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "10": {
+        "dem_votes": 161915,
+        "rep_votes": 145979,
+        "other_votes": 0,
+        "total_votes": 307894,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -15936,
+        "margin_pct": -5.175807258342157,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "11": {
+        "dem_votes": 221939,
+        "rep_votes": 47556,
+        "other_votes": 0,
+        "total_votes": 269495,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -174383,
+        "margin_pct": -64.70732295589899,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "12": {
+        "dem_votes": 121975,
+        "rep_votes": 184652,
+        "other_votes": 0,
+        "total_votes": 306627,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": 62677,
+        "margin_pct": 20.440796146458073,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "13": {
+        "dem_votes": 183129,
+        "rep_votes": 141626,
+        "other_votes": 0,
+        "total_votes": 324755,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -41503,
+        "margin_pct": -12.77978784006405,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "14": {
+        "dem_votes": 152351,
+        "rep_votes": 168774,
+        "other_votes": 0,
+        "total_votes": 321125,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": 16423,
+        "margin_pct": 5.114207862981704,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "15": {
+        "dem_votes": 155779,
+        "rep_votes": 141345,
+        "other_votes": 0,
+        "total_votes": 297124,
+        "dem_candidate": "John J. Kulewicz",
+        "rep_candidate": "Keith Faber",
+        "margin": -14434,
+        "margin_pct": -4.8579044439358645,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      }
+    }
+  }
+}

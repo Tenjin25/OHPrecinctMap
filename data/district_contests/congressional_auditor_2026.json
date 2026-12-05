@@ -1,0 +1,193 @@
+{
+  "scope": "congressional",
+  "contest_type": "auditor",
+  "year": 2026,
+  "status": "official",
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "aggregation": "precinct crosswalk; inferred assignments where precinct codes changed",
+  "unmatched_precincts": 0,
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 190905,
+        "rep_votes": 146874,
+        "other_votes": 0,
+        "total_votes": 337779,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": -44031,
+        "margin_pct": -13.035446253319478,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "2": {
+        "dem_votes": 90029,
+        "rep_votes": 189542,
+        "other_votes": 0,
+        "total_votes": 279571,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 99513,
+        "margin_pct": 35.594893604844565,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "3": {
+        "dem_votes": 229005,
+        "rep_votes": 82914,
+        "other_votes": 0,
+        "total_votes": 311919,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": -146091,
+        "margin_pct": -46.83619785905957,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "4": {
+        "dem_votes": 115004,
+        "rep_votes": 207860,
+        "other_votes": 0,
+        "total_votes": 322864,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 92856,
+        "margin_pct": 28.76009713068041,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 123697,
+        "rep_votes": 185494,
+        "other_votes": 0,
+        "total_votes": 309191,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 61797,
+        "margin_pct": 19.986674903215164,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "6": {
+        "dem_votes": 110818,
+        "rep_votes": 174444,
+        "other_votes": 0,
+        "total_votes": 285262,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 63626,
+        "margin_pct": 22.30440787767035,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "7": {
+        "dem_votes": 165125,
+        "rep_votes": 172350,
+        "other_votes": 0,
+        "total_votes": 337475,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 7225,
+        "margin_pct": 2.1408993258759907,
+        "winner": "REP",
+        "color": "#fcbba1"
+      },
+      "8": {
+        "dem_votes": 135682,
+        "rep_votes": 179074,
+        "other_votes": 0,
+        "total_votes": 314756,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 43392,
+        "margin_pct": 13.785916710086543,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "9": {
+        "dem_votes": 154977,
+        "rep_votes": 148175,
+        "other_votes": 0,
+        "total_votes": 303152,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": -6802,
+        "margin_pct": -2.2437589064231807,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "10": {
+        "dem_votes": 159848,
+        "rep_votes": 147771,
+        "other_votes": 0,
+        "total_votes": 307619,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": -12077,
+        "margin_pct": -3.925960360055783,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "11": {
+        "dem_votes": 219327,
+        "rep_votes": 50650,
+        "other_votes": 0,
+        "total_votes": 269977,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": -168677,
+        "margin_pct": -62.47828518725669,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "12": {
+        "dem_votes": 119765,
+        "rep_votes": 187145,
+        "other_votes": 0,
+        "total_votes": 306910,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 67380,
+        "margin_pct": 21.954318855690595,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "13": {
+        "dem_votes": 176843,
+        "rep_votes": 147629,
+        "other_votes": 0,
+        "total_votes": 324472,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": -29214,
+        "margin_pct": -9.003550383392096,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "14": {
+        "dem_votes": 148103,
+        "rep_votes": 175447,
+        "other_votes": 0,
+        "total_votes": 323550,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": 27344,
+        "margin_pct": 8.451244011744707,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "15": {
+        "dem_votes": 152461,
+        "rep_votes": 144482,
+        "other_votes": 0,
+        "total_votes": 296943,
+        "dem_candidate": "Annette Blackwell",
+        "rep_candidate": "Frank LaRose",
+        "margin": -7979,
+        "margin_pct": -2.6870476825518703,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "year": 2026,
+  "status": "official",
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "aggregation": "precinct crosswalk; inferred assignments where precinct codes changed",
+  "unmatched_precincts": 0,
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 193870,
+        "rep_votes": 132459,
+        "other_votes": 14645,
+        "total_votes": 340974,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -61411,
+        "margin_pct": -18.010464140960895,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "2": {
+        "dem_votes": 92619,
+        "rep_votes": 172852,
+        "other_votes": 16287,
+        "total_votes": 281758,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": 80233,
+        "margin_pct": 28.475855166490394,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "3": {
+        "dem_votes": 235496,
+        "rep_votes": 71116,
+        "other_votes": 10829,
+        "total_votes": 317441,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -164380,
+        "margin_pct": -51.78285098648253,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "4": {
+        "dem_votes": 119993,
+        "rep_votes": 188334,
+        "other_votes": 17335,
+        "total_votes": 325662,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": 68341,
+        "margin_pct": 20.98525465052723,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 128403,
+        "rep_votes": 166653,
+        "other_votes": 17405,
+        "total_votes": 312461,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": 38250,
+        "margin_pct": 12.241527742662283,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "6": {
+        "dem_votes": 114763,
+        "rep_votes": 156823,
+        "other_votes": 17602,
+        "total_votes": 289188,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": 42060,
+        "margin_pct": 14.544171957342627,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "7": {
+        "dem_votes": 173868,
+        "rep_votes": 155254,
+        "other_votes": 13311,
+        "total_votes": 342433,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -18614,
+        "margin_pct": -5.435807880665707,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "8": {
+        "dem_votes": 137912,
+        "rep_votes": 164074,
+        "other_votes": 15304,
+        "total_votes": 317290,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": 26162,
+        "margin_pct": 8.245453685902486,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "9": {
+        "dem_votes": 158496,
+        "rep_votes": 132274,
+        "other_votes": 15984,
+        "total_votes": 306754,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -26222,
+        "margin_pct": -8.548217790151066,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "10": {
+        "dem_votes": 161875,
+        "rep_votes": 134489,
+        "other_votes": 14551,
+        "total_votes": 310915,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -27386,
+        "margin_pct": -8.808195165881349,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "11": {
+        "dem_votes": 218816,
+        "rep_votes": 43637,
+        "other_votes": 10544,
+        "total_votes": 272997,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -175179,
+        "margin_pct": -64.16883702018703,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "12": {
+        "dem_votes": 123575,
+        "rep_votes": 169536,
+        "other_votes": 16542,
+        "total_votes": 309653,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": 45961,
+        "margin_pct": 14.842743328822907,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "13": {
+        "dem_votes": 183028,
+        "rep_votes": 130242,
+        "other_votes": 15827,
+        "total_votes": 329097,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -52786,
+        "margin_pct": -16.039647884970083,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "14": {
+        "dem_votes": 154211,
+        "rep_votes": 156333,
+        "other_votes": 17181,
+        "total_votes": 327725,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": 2122,
+        "margin_pct": 0.6474940880311236,
+        "winner": "REP",
+        "color": "#fcbba1"
+      },
+      "15": {
+        "dem_votes": 157376,
+        "rep_votes": 129954,
+        "other_votes": 14051,
+        "total_votes": 301381,
+        "dem_candidate": "Sherrod Brown",
+        "rep_candidate": "Jon Husted",
+        "margin": -27422,
+        "margin_pct": -9.098781940467383,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

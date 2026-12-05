@@ -3,6 +3,7 @@ __pycache__/
 
 data/_tmp_census_downloads/
 data/*/*__precinct.csv
+!data/2026/20261103__oh__general__precinct.csv
 data/census/tl_2010_39_county10/
 data/census/tl_2010_39_tabblock10/
 data/census/tl_2010_39_vtd10/

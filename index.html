@@ -628,7 +628,7 @@
     <meta name="copyright" content="© 2026 Shamar Does Elections. All Rights Reserved.">
     <!-- Watermark: SDE Creator Attribution | Created by Shamar Davis | Copyright 2026 Shamar Does Elections -->
     <meta property="og:title" content="Ohio Election Atlas (2000-2026)">
-    <meta property="og:description" content="Interactive visualization of Ohio election trends from 2000 to 2026, with county, precinct, and district views. 2026 results are unofficial until certified.">
+    <meta property="og:description" content="Interactive visualization of Ohio election trends from 2000 to 2026, with county, precinct, and district views, including official 2026 results.">
     <meta property="og:image" content="preview.png">
     <meta name="twitter:card" content="summary_large_image">
     <link href='https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.css' rel='stylesheet'>
@@ -10688,8 +10688,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-10-06-mobile-contest-ready-v4';
-    const APP_BUILD_ID = '2026-10-06-mobile-contest-ready-v4';
+    const DATA_CACHE_BUSTER = '2026-12-05-official-canvass-v1';
+    const APP_BUILD_ID = '2026-12-05-official-canvass-v1';
 
     function withCacheBuster(path) {
       const p = (path || '').toString().trim();

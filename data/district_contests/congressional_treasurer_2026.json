@@ -1,0 +1,193 @@
+{
+  "scope": "congressional",
+  "contest_type": "treasurer",
+  "year": 2026,
+  "status": "official",
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "aggregation": "precinct crosswalk; inferred assignments where precinct codes changed",
+  "unmatched_precincts": 0,
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 193541,
+        "rep_votes": 141905,
+        "other_votes": 0,
+        "total_votes": 335446,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -51636,
+        "margin_pct": -15.39323765971274,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "2": {
+        "dem_votes": 91456,
+        "rep_votes": 186828,
+        "other_votes": 0,
+        "total_votes": 278284,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": 95372,
+        "margin_pct": 34.27146368458122,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "3": {
+        "dem_votes": 231003,
+        "rep_votes": 77942,
+        "other_votes": 0,
+        "total_votes": 308945,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -153061,
+        "margin_pct": -49.543122562268366,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "4": {
+        "dem_votes": 117247,
+        "rep_votes": 203630,
+        "other_votes": 0,
+        "total_votes": 320877,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": 86383,
+        "margin_pct": 26.920907388189242,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 126585,
+        "rep_votes": 180382,
+        "other_votes": 0,
+        "total_votes": 306967,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": 53797,
+        "margin_pct": 17.525336599699642,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "6": {
+        "dem_votes": 114445,
+        "rep_votes": 169475,
+        "other_votes": 0,
+        "total_votes": 283920,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": 55030,
+        "margin_pct": 19.382220343758803,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "7": {
+        "dem_votes": 169195,
+        "rep_votes": 163639,
+        "other_votes": 0,
+        "total_votes": 332834,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -5556,
+        "margin_pct": -1.6693006123172514,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "8": {
+        "dem_votes": 138591,
+        "rep_votes": 174448,
+        "other_votes": 0,
+        "total_votes": 313039,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": 35857,
+        "margin_pct": 11.454483307191756,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "9": {
+        "dem_votes": 158594,
+        "rep_votes": 142836,
+        "other_votes": 0,
+        "total_votes": 301430,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -15758,
+        "margin_pct": -5.227747735792721,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "10": {
+        "dem_votes": 163047,
+        "rep_votes": 143413,
+        "other_votes": 0,
+        "total_votes": 306460,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -19634,
+        "margin_pct": -6.406708869020426,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "11": {
+        "dem_votes": 220832,
+        "rep_votes": 47184,
+        "other_votes": 0,
+        "total_votes": 268016,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -173648,
+        "margin_pct": -64.79016178138619,
+        "winner": "DEM",
+        "color": "#2171b5"
+      },
+      "12": {
+        "dem_votes": 121685,
+        "rep_votes": 183433,
+        "other_votes": 0,
+        "total_votes": 305118,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": 61748,
+        "margin_pct": 20.237416343840746,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "13": {
+        "dem_votes": 182947,
+        "rep_votes": 139179,
+        "other_votes": 0,
+        "total_votes": 322126,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -43768,
+        "margin_pct": -13.587229841738946,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "14": {
+        "dem_votes": 152633,
+        "rep_votes": 167634,
+        "other_votes": 0,
+        "total_votes": 320267,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": 15001,
+        "margin_pct": 4.683904367293539,
+        "winner": "REP",
+        "color": "#fcbba1"
+      },
+      "15": {
+        "dem_votes": 155031,
+        "rep_votes": 139581,
+        "other_votes": 0,
+        "total_votes": 294612,
+        "dem_candidate": "Seth Walsh",
+        "rep_candidate": "Jay Edwards",
+        "margin": -15450,
+        "margin_pct": -5.244185572889088,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

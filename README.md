@@ -82,6 +82,14 @@ This matters because Ohio has a lot of places that are not tossups, but are stil
 
 ## Update Log
 
+### 2026-12-05
+
+- Imported Ohio's November 3, 2026 official precinct canvass for eight statewide races, including the special U.S. Senate election. County results now sum the certified precinct votes, replacing election night figures.
+- Added official precinct overlays and statewide-race district aggregations on every supported line vintage: 2022 congressional and legislative, 2024 congressional and legislative, and 2026 congressional. District-level U.S. House, Ohio House, and Ohio Senate results on their election-era lines now sum the official precinct canvass directly.
+- The source workbook omits precinct-level write-ins. District-wide statewide-race totals use weighted precinct crosswalks, with changed precinct codes assigned from 2026 district ballots or district relationships. The older-line assignments use overlap estimates where direct crosswalks are absent, so these district aggregations are estimates. See `data/2026/official_import_report.json` for coverage counts by line vintage.
+- The existing precinct geometry matches 8,640 of the 8,834 official precinct codes. The remaining 194 precincts are included in county and district totals but need updated boundaries before they can be drawn individually on the precinct map.
+- Reimport with `python scripts/import_2026_official_precincts.py path/to/2026statewide-races-by-precinct.xlsx`. The normalized precinct CSV and an import report are under `data/2026`.
+
 ### 2026-11-07
 
 - Clarified that the 2026 U.S. Senate race is the special election for the remainder of JD Vance's term, ending January 3, 2029, and paired its shift and trend comparisons with the same seat's 2022 result.

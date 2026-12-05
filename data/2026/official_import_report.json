@@ -1,0 +1,110 @@
+{
+  "source": "Ohio Secretary of State, November 3, 2026 General Official Canvass",
+  "source_workbook": "2026statewide-races-by-precinct.xlsx",
+  "source_sha256": "b7ff0ef6917b463a8f3f813222033d244379a87051f0c54502fe3fdd5d26d0db",
+  "precincts": 8834,
+  "precinct_geometry_match": 8640,
+  "precincts_without_geometry": 194,
+  "governor_votes_without_geometry": 98368,
+  "district_crosswalks": {
+    "congressional_2022_lines": {
+      "source_precincts": 8834,
+      "inferred_assignments": 90,
+      "unmatched_precincts": 0,
+      "unmatched_examples": []
+    },
+    "state_house_2022_lines": {
+      "source_precincts": 8834,
+      "inferred_assignments": 139,
+      "unmatched_precincts": 0,
+      "unmatched_examples": []
+    },
+    "state_senate_2022_lines": {
+      "source_precincts": 8834,
+      "inferred_assignments": 142,
+      "unmatched_precincts": 0,
+      "unmatched_examples": []
+    },
+    "congressional_2024_lines": {
+      "source_precincts": 8834,
+      "inferred_assignments": 90,
+      "unmatched_precincts": 0,
+      "unmatched_examples": []
+    },
+    "state_house_2024_lines": {
+      "source_precincts": 8834,
+      "inferred_assignments": 90,
+      "unmatched_precincts": 0,
+      "unmatched_examples": []
+    },
+    "state_senate_2024_lines": {
+      "source_precincts": 8834,
+      "inferred_assignments": 115,
+      "unmatched_precincts": 0,
+      "unmatched_examples": []
+    },
+    "congressional_2026_lines": {
+      "source_precincts": 8834,
+      "inferred_assignments": 90,
+      "unmatched_precincts": 0,
+      "unmatched_examples": []
+    }
+  },
+  "workbook_precinct_totals": {
+    "governor": {
+      "DEM": 2460474,
+      "OTHER": 154560,
+      "REP": 2065047
+    },
+    "attorney_general": {
+      "REP": 2285707,
+      "DEM": 2339658,
+      "OTHER": 0
+    },
+    "auditor": {
+      "DEM": 2291590,
+      "REP": 2339850,
+      "OTHER": 0
+    },
+    "secretary_of_state": {
+      "OTHER": 137206,
+      "DEM": 2340984,
+      "REP": 2155980
+    },
+    "treasurer": {
+      "REP": 2261509,
+      "DEM": 2336832,
+      "OTHER": 0
+    },
+    "justice_of_the_supreme_court_term_commencing_01_01_2027": {
+      "REP": 2244252,
+      "DEM": 2362069,
+      "OTHER": 0
+    },
+    "justice_of_the_supreme_court_term_commencing_01_02_2027": {
+      "DEM": 2379053,
+      "REP": 2228289,
+      "OTHER": 0
+    },
+    "us_senate": {
+      "DEM": 2354302,
+      "OTHER": 227398,
+      "REP": 2104029
+    },
+    "us_house": {
+      "REP": 2205956,
+      "DEM": 2373288,
+      "OTHER": 53760
+    },
+    "state_senate": {
+      "REP": 1045870,
+      "DEM": 1215925,
+      "OTHER": 3742
+    },
+    "state_house": {
+      "REP": 2189398,
+      "DEM": 2306420,
+      "OTHER": 38538
+    }
+  }
+}
